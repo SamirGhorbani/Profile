@@ -63,7 +63,7 @@ export const de: Messages = {
     paragraphs: [
       "Ich bin Full-Stack-.NET-Entwickler mit über sieben Jahren Erfahrung in der Entwicklung unternehmenskritischer Webanwendungen. Ich konzipiere und realisiere Systeme vom Datenmodell und der API bis zur Angular-Oberfläche — mit dem Anspruch, dass sie im Alltag zuverlässig funktionieren.",
       "Meine Arbeit ist dann erfolgreich, wenn Prozesse spürbar besser werden: Ein von mir mitgestaltetes Bewerbermanagementsystem verkürzt die Rekrutierung um 60 % und arbeitet vollständig papierlos. Ein KPI- und Bonusberechnungssystem automatisiert die Vergütung für über 6.000 Mitarbeiter.",
-      "Ich suche ein strukturiertes, professionelles und technologisch fortschrittliches Umfeld. Ein Umzug nach Deutschland ist für mich keine Hürde: Ich bin kurzfristig einreisebereit, arbeite aktiv an meinem Deutsch (aktuell B3) und kann die Blue Card unkompliziert direkt nach Erhalt eines Arbeitsvertrags beantragen.",
+      "Ich suche ein strukturiertes, professionelles und technologisch fortschrittliches Umfeld. Ein Umzug nach Deutschland ist für mich keine Hürde: Ich bin kurzfristig einreisebereit, arbeite aktiv an meinem Deutsch (aktuell B2) und kann die Blue Card unkompliziert direkt nach Erhalt eines Arbeitsvertrags beantragen.",
     ],
     quote:
       "Mein Ziel ist es, mein Wissen in anspruchsvollen Projekten einzubringen — in einem Umfeld, in dem gute Architektur und saubere Umsetzung zählen.",
@@ -282,7 +282,7 @@ export const de: Messages = {
     },
     languagesTitle: "Sprachen",
     languages: [
-      { name: "Deutsch", level: "B3", note: "Sicheres Arbeiten, Ausbau Richtung C1", percent: 80 },
+      { name: "Deutsch", level: "B2", note: "Sicheres Arbeiten, Ausbau Richtung C1", percent: 80 },
       { name: "Englisch", level: "A2", note: "Grundkenntnisse, technisches Leseverständnis", percent: 40 },
       { name: "Persisch", level: "Muttersprache", note: "Verhandlungssicher", percent: 100 },
     ],
