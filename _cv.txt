@@ -1,0 +1,48 @@
+=== PAGE 1 ===
+Samir GhorbaniFull-Stack .NET Entwickler
+Kontaktdaten +98 915 046 8698
+samirghorbani1991@gmail.com
+LinkedIn linkedin.com/in/samir-ghorbani
+Geburtsdatum 11.05.1991
+Familienstand verheiratet, 1 Kind
+Profil
+Erfahrener Full-Stack .NET Entwickler mit über 7 Jahren Berufserfahrung in der Entwicklung
+unternehmenskritischer Webanwendungen. Fundierte Kenntnisse in ASP.NET Core, C#, Entity Framework
+Core sowie Angular und TypeScript. Erfolge bei der Digitalisierung von Rekrutierungs- und
+Industrieprozessen (Bonusautomatisierung für 6.000+ Mitarbeiter). Motiviert für eine Tätigkeit in
+Deutschland und kurzfristig einreisebereit.
+Berufserfahrung
+Oktober 2022 – heute Full Stack .NET Entwickler bei Iran Khodro Khorasan IKKCO, Mashhad
+• Entwicklung mit ASP.NET Core, C#, Angular
+• Konzeption & Implementierung eines ganzheitlichen ATS mit kartenbasiertem Workflow, vollständiger
+Papierlosigkeit und 60 % schnellerer Rekrutierung
+• KI-basiertes Kennzeichenerkennungssystem
+• KPI- und Bonusberechnungssystem für 6.000+ Mitarbeiter
+Sep 2019 – Juli 2022 .NET Webentwickler bei Matin Asman Pars (MYCO), Mashhad
+• Backend-Entwicklung mit ASP.NET Core Web API & Entity Framework Core
+• Entwicklung eines digitalen Beschaffungsworkflowsystems
+• Mitarbeit an großen MVC-Projekten
+Sep 2017 – Juli 2019 IT-Spezialist im Militärdienst, Mashhad
+• Entwicklung eines Dokumentenmanagementsystems (DMS) mit Windows Forms zur Optimierung der
+Dokumentenverwaltung und Prozesseffizienz
+Aug 2015 – Juli 2017 Praktikant Webentwicklung bei Hosh Sabz Iranian, Mashhad
+• ASP.NET, C#, SQL Server
+März 2014 – Juli 2015 Selbststudium & eigene Projekte
+Studium
+Sep 2009 – Feb 2014 Bachelor Computer-Ingenieurwesen (Software)
+Technische Universität Quchan
+Abschlussnote: 2,2 (15,95 von 20 Punkten)
+• Projekt: Entwicklung einer biografischen Webseite (Lebensläufe, Erzählungen) mit ASP.NET Web Forms
+und C#
+Kenntnisse
+Backend C#, ASP.NET Core, Entity Framework Core, LINQ, REST APIs, Clean Architecture, ASP.NET MVC
+Frontend Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap
+Datenbanken Microsoft SQL Server
+Tools Git, GitLab, TFS, Visual Studio, Tableau, RDLC Reports
+Sprachen & Persönliches
+Deutsch B1
+Englisch Grundkenntnisse (A2)
+Persisch Muttersprache
+Stärken Zuverlässig, teamfähig, schnelle Auffassungsgabe, strukturiert
+Führerschein Klasse B
+Samir Ghorbani
