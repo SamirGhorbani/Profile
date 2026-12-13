@@ -52,7 +52,7 @@ export const de: Messages = {
       { value: "7+", label: "Jahre Berufserfahrung" },
       { value: "6.000+", label: "Mitarbeiter im Bonussystem" },
       { value: "60 %", label: "schnellere Rekrutierung" },
-      { value: "B3", label: "Deutsch" },
+      { value: "B2", label: "Deutsch" },
     ],
     cardNote: "Aktuelle Verfügbarkeit",
     cardNoteValue: "Kündigungsfrist: 2 Monate",
